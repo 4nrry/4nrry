@@ -7,9 +7,8 @@ Most of my day-to-day work lives in private repositories. **[4nrry.dev/dev](http
 ## Work & Products
 
 - **[Smart Compost](https://github.com/smart-compost)** — Environmental IoT platform in production. Joined as the sole developer and built the core stack end to end: C++/PlatformIO firmware across an ESP32 fleet (OTA with rollback, watchdog, NimBLE, calibrated gas sensors), a React Native app with custom BLE provisioning, RabbitMQ/Redis ingestion with outbox idempotency across NestJS microservices on PostgreSQL, three React web apps, Docker Swarm (Traefik, Grafana, Loki), and OAuth2/npm MCP interfaces.
-- **[Ocean Words](https://github.com/ocean-words)** — EdTech platform in internal beta: OAuth remote MCP server for school operations, real-time classroom games on Cloudflare Durable Objects (WebSocket Hibernation), and a nightly CEFR-graded news pipeline. TypeScript end to end.
+- **[Kyplen](https://kyplen.com)** — Applied-AI product studio & software lab shipping web, 3D, and agentic products on Cloudflare Workers (Astro SSR, TanStack Start, Three.js dioramas, Neon PostgreSQL, multi-provider LLM orchestration, and a custom `d3-force` infinite-canvas UI). Active product under Kyplen: **[Ocean Words](https://github.com/ocean-words)** (EdTech platform in internal beta with an OAuth remote MCP server, real-time classroom games on Cloudflare Durable Objects with WebSocket Hibernation, FSRS spaced repetition, and a nightly CEFR news pipeline).
 - **[LOTVS Finance](https://github.com/LOTVSFinance)** — Personal-finance platform in alpha: NestJS + PostgreSQL + TanStack Start on Cloudflare Workers (Hyperdrive, R2), Open Finance (Belvo), recurring payments/NFS-e, Better Auth MCP, cost/abuse-aware LLM routing, and E2E merge gates.
-- **[Kyplen](https://kyplen.com)** — Interactive web & 3D product engineering: Astro SSR on Cloudflare Workers, 12 Three.js dioramas with halftone transitions, Neon PostgreSQL, and an internal `d3-force` infinite-canvas workspace with orbital node physics.
 
 ## Open Source
 
