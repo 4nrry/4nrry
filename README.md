@@ -1,15 +1,15 @@
 # Anrry Petrin
 
-Software engineer building production IoT systems, developer tooling, and full-stack web and mobile products — mostly in TypeScript and Rust, dropping into C++ or Linux internals when hardware gets in the way.
+AI & Product Engineer working in TypeScript and Rust — from ESP32 firmware and Linux hardware internals up to NestJS microservices, Cloudflare Workers, and MCP tooling for AI agents.
 
-Most of my day-to-day engineering lives in private repositories. **[4nrry.dev/dev](https://4nrry.dev/dev)** replays the last two years of that activity from the GitHub API, synced every six hours through a sanitized Cloudflare Worker ([source](https://github.com/4nrry/4nrry.dev)).
+Most of my day-to-day work lives in private repositories. **[4nrry.dev/dev](https://4nrry.dev/dev)** replays the last two years of that activity from the GitHub API, synced every six hours through a sanitized Cloudflare Worker ([source](https://github.com/4nrry/4nrry.dev)).
 
-## Now
+## Work & Products
 
-- **[Smart Compost](https://github.com/smart-compost)** — Real-time composting, gas, and odor monitoring platform in production. Joined as the only developer and now lead the software platform: NestJS microservices on PostgreSQL, three React web apps, a React Native app with Bluetooth handheld-meter integration, Docker Swarm infrastructure (Traefik, Grafana, Loki), and targeted C++ work on the sensor firmware bridge.
-- **[Kyplen](https://kyplen.com)** — Web engineering studio and interactive preview platform in production: Astro SSR on Cloudflare Workers, Three.js 3D dioramas, Neon PostgreSQL, and Overture Maps local-business presence pipelines.
-- **[Ocean Words](https://github.com/ocean-words)** — Platform for independent English teachers (in internal beta): classes, attendance, tuition, flashcards, and classroom games, paired with an OAuth remote MCP server for school operations and a separate nightly CEFR-graded news pipeline. TypeScript end to end.
-- **[LOTVS Finance](https://github.com/LOTVSFinance)** — Personal-finance application (in alpha). Designed the backend architecture and API in NestJS and PostgreSQL, gated by end-to-end tests on every merge.
+- **[Smart Compost](https://github.com/smart-compost)** — Environmental IoT platform in production. Joined as the sole developer and built the core stack end to end: C++/PlatformIO firmware across an ESP32 fleet (OTA with rollback, watchdog, NimBLE, calibrated gas sensors), a React Native app with custom BLE provisioning, RabbitMQ/Redis ingestion with outbox idempotency across NestJS microservices on PostgreSQL, three React web apps, Docker Swarm (Traefik, Grafana, Loki), and OAuth2/npm MCP interfaces.
+- **[Ocean Words](https://github.com/ocean-words)** — EdTech platform in internal beta: OAuth remote MCP server for school operations, real-time classroom games on Cloudflare Durable Objects (WebSocket Hibernation), and a nightly CEFR-graded news pipeline. TypeScript end to end.
+- **[LOTVS Finance](https://github.com/LOTVSFinance)** — Personal-finance platform in alpha: NestJS + PostgreSQL + TanStack Start on Cloudflare Workers (Hyperdrive, R2), Open Finance (Belvo), recurring payments/NFS-e, Better Auth MCP, cost/abuse-aware LLM routing, and E2E merge gates.
+- **[Kyplen](https://kyplen.com)** — Interactive web & 3D product engineering: Astro SSR on Cloudflare Workers, 12 Three.js dioramas with halftone transitions, Neon PostgreSQL, and an internal `d3-force` infinite-canvas workspace with orbital node physics.
 
 ## Open Source
 
